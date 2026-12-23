@@ -25,11 +25,3 @@ npm run dev        # http://localhost:5173
 Until `public/cv.pdf` exists, the CV buttons show "CV is being updated".
 Until a repo link is filled in, its "View Repo" button shows "Repo coming soon".
 
-## Deploy on Netlify
-
-1. Push this folder to a GitHub repo.
-2. Netlify → **Add new site → Import an existing project** → pick the repo.
-3. Build settings are read from `netlify.toml` (`npm run build`, publish `dist`). Click **Deploy**.
-4. Contact form: Netlify → your site → **Forms** → enable form detection, then redeploy once. Messages show up there (you can turn on email notifications).
-
-Optional: **Domain management** → add a custom domain (HTTPS is automatic).
