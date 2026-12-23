@@ -1,0 +1,18 @@
+[build]
+  command = "npm run build"
+  publish = "dist"
+
+[build.environment]
+  NODE_VERSION = "22"
+
+# Long cache for hashed assets
+[[headers]]
+  for = "/assets/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
+
+# Always download the CV with a friendly file name
+[[headers]]
+  for = "/cv.pdf"
+  [headers.values]
+    Content-Disposition = "attachment; filename=Zain-Bhatti-CV.pdf"
