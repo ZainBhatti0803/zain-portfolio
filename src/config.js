@@ -14,7 +14,7 @@ export const LINKS = {
     stegolab: '',
   },
 
-  email: 'zain262003@gmail.com',
+  email: 'zainbhatti.0803@gmail.com',
   linkedin: 'https://www.linkedin.com/in/zain-bhatti-9044aa293/',
 };
 
